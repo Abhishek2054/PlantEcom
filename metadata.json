@@ -1,0 +1,6 @@
+{
+  "name": "Kuroda Atelier",
+  "description": "Architectural objects, lighting, and precision desk hardware storefront with shopping bag, server-verified payment integration, and order history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
